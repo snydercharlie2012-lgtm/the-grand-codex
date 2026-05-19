@@ -1,0 +1,8 @@
+# Parent map name (leave empty or write 'none' for the top-level world map)
+PARENT: none
+
+# PIN FORMAT: Y, X, Pin Name, Description, Target Action/File
+# If the target ends in .jpg, it swaps the map image. 
+# If it ends in .md, it opens a wiki page.
+PIN: 500, 750, Kingdom of Valoria, Click to zoom into the kingdom map, valoria-country-map.jpg
+PIN: 200, 400, The Sunken Isles, A treacherous archipelago, islands.md

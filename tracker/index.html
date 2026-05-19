@@ -1,0 +1,1296 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Hero Character Dashboard (Uniform UI Edition) - The Grand Codex</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="gold">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#hero-character-dashboard-uniform-ui-edition" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="The Grand Codex" class="md-header__button md-logo" aria-label="The Grand Codex" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            The Grand Codex
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Hero Character Dashboard (Uniform UI Edition)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../characters/" class="md-tabs__link">
+          
+  
+  
+  Characters
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../monsters/" class="md-tabs__link">
+          
+  
+  
+  Monsters
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../locations/" class="md-tabs__link">
+          
+  
+  
+  Locations
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="The Grand Codex" class="md-nav__button md-logo" aria-label="The Grand Codex" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    The Grand Codex
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Characters
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Characters
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../characters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    None
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monsters
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Monsters
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../monsters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    None
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Locations
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Locations
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../locations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    None
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="hero-character-dashboard-uniform-ui-edition">Hero Character Dashboard (Uniform UI Edition)</h1>
+<style>
+    .ttrpg-container { background-color: #121214; font-family: system-ui, -apple-system, sans-serif; color: #e3e3e6; padding: 24px; border-radius: 12px; border: 1px solid #2a2a32; max-width: 1200px; margin: 20px auto; }
+    .ttrpg-card { background: #1a1a1e; border: 1px solid #2a2a32; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+    .ttrpg-card-header { font-size: 0.95em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #d4af37; margin-bottom: 14px; border-bottom: 1px solid #2a2a32; padding-bottom: 6px; display: flex; justify-content: space-between; align-items: center; }
+    .ttrpg-label { font-size: 0.8em; font-weight: 600; color: #a3a3a3; display: block; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.03em; }
+    .ttrpg-input, .ttrpg-select { width: 100%; padding: 10px; background: #121214; border: 1px solid #2a2a32; color: #fff; border-radius: 6px; font-size: 0.9em; box-sizing: border-box; transition: border-color 0.2s; }
+    .ttrpg-input:focus, .ttrpg-select:focus { border-color: #d4af37; outline: none; }
+    .ttrpg-grid-header { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 16px; margin-bottom: 16px; }
+    .ttrpg-grid-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .ttrpg-stat-card { background: #1a1a1e; border: 1px solid #2a2a32; border-radius: 8px; padding: 14px; text-align: center; cursor: pointer; transition: background 0.2s, border-color 0.2s; position: relative; }
+    .ttrpg-stat-card:hover { background: #222228; border-color: #3a3a45; }
+    .ttrpg-stat-bonus { font-size: 1.4em; font-weight: 700; color: #d4af37; margin: 4px 0; }
+    .ttrpg-btn { background: #d4af37; color: #121214; font-weight: 700; border: none; padding: 10px 16px; border-radius: 6px; font-size: 0.85em; cursor: pointer; text-transform: uppercase; letter-spacing: 0.05em; display: inline-flex; align-items: center; justify-content: center; gap: 6px; transition: opacity 0.2s; }
+    .ttrpg-btn:hover { opacity: 0.9; }
+    .ttrpg-btn-danger { background: #ff4d4d; color: #121214; }
+    .ttrpg-bar-bg { width: 100%; background: #121214; height: 8px; border-radius: 4px; overflow: hidden; border: 1px solid #2a2a32; margin-top: 4px; }
+    .ttrpg-bar-fill { height: 100%; width: 0%; transition: width 0.3s; }
+
+    /* Cleaned list architecture to strip default paddings throwing layouts off-center */
+    .ttrpg-list { list-style: none; padding: 0 !important; margin: 0 !important; display: flex; flex-direction: column; gap: 8px; }
+    .ttrpg-list-item { background: #121214; padding: 10px 12px; border-radius: 6px; display: flex; flex-direction: column; gap: 8px; border: 1px solid #2a2a32; font-size: 0.9em; box-sizing: border-box; width: 100%; margin: 0; }
+    .ttrpg-list-item.active { border-color: #d4af37; background: #1a1a1e; }
+
+    .ttrpg-tab { padding: 6px 12px; font-size: 0.8em; font-weight: 700; cursor: pointer; background: #121214; border: 1px solid #2a2a32; color: #a3a3a3; border-radius: 4px; text-transform: uppercase; display: inline-flex; align-items: center; gap: 8px; }
+    .ttrpg-tab.active { background: #d4af37; color: #121214; border-color: #d4af37; }
+    .ttrpg-buff-badge { background: #222228; border: 1px solid #3a3a45; padding: 4px 8px; border-radius: 4px; font-size: 0.8em; display: inline-flex; align-items: center; gap: 8px; }
+</style>
+
+<div class="ttrpg-container">
+
+    <div class="ttrpg-grid-header">
+        <div>
+            <label class="ttrpg-label">Character Name</label>
+            <input type="text" id="char-name" placeholder="Hero Name" class="ttrpg-input">
+        </div>
+        <div>
+            <label class="ttrpg-label">⚔️ Archetype Class</label>
+            <input type="text" id="char-class-display-top" readonly placeholder="Search via Vault" class="ttrpg-input" style="color: #d4af37; font-weight: bold; cursor: not-allowed;">
+        </div>
+        <div>
+            <label class="ttrpg-label">Level</label>
+            <input type="number" id="char-level" value="1" min="1" class="ttrpg-input" style="text-align: center;">
+        </div>
+        <div>
+            <label class="ttrpg-label">🎯 Prof. Value</label>
+            <input type="number" id="char-prof-bonus" value="2" min="1" class="ttrpg-input" style="text-align: center; color: #d4af37;">
+        </div>
+        <div>
+            <label class="ttrpg-label">❤️ Health (HP)</label>
+            <input type="number" id="char-hp" value="10" class="ttrpg-input" style="text-align: center;">
+        </div>
+    </div>
+
+    <div id="class-info-tray" class="ttrpg-card" style="display: none; background: #141417; border-color: #31313a;">
+        <div style="font-size: 0.85em; margin-bottom: 6px;"><span class="ttrpg-label" style="display:inline-block; margin:0 6px 0 0;">Class Tags:</span><span id="class-tags-display" style="color:#fff;">None</span></div>
+        <div style="font-size: 0.85em;"><span class="ttrpg-label" style="display:inline-block; margin:0 6px 0 0;">Automatic Kit:</span><span id="class-prof-display" style="color:#d4af37; font-weight:600;">None</span></div>
+    </div>
+
+    <div class="ttrpg-card">
+        <div class="ttrpg-card-header">⚖️ Physical Dimensions & Encumbrance Engine</div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
+            <div>
+                <label class="ttrpg-label">Height Configuration</label>
+                <div style="display: flex; gap: 6px; align-items: center;">
+                    <input type="number" id="size-feet" value="5" class="ttrpg-input" style="text-align: center;">
+                    <span style="color: #555; font-size: 0.85em;">ft</span>
+                    <input type="number" id="size-inches" value="11" class="ttrpg-input" style="text-align: center;">
+                    <span style="color: #555; font-size: 0.85em;">in</span>
+                </div>
+            </div>
+            <div>
+                <label class="ttrpg-label">Weight Configuration</label>
+                <div style="display: flex; gap: 6px; align-items: center;">
+                    <input type="number" id="physical-weight" value="150" class="ttrpg-input" style="text-align: center;">
+                    <span style="color: #555; font-size: 0.85em;">lbs</span>
+                </div>
+            </div>
+            <div style="grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; border-top: 1px solid #2a2a32; padding-top: 12px; margin-top: 4px;">
+                <div>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.8em; font-weight:600;">
+                        <span style="color:#a3a3a3;">💪 CARRYING WEIGHT LOAD:</span>
+                        <span id="weight-status-text">0 / 172.5 lbs</span>
+                    </div>
+                    <div class="ttrpg-bar-bg"><div id="weight-bar-fill" class="ttrpg-bar-fill" style="background: #d4af37;"></div></div>
+                </div>
+                <div>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.8em; font-weight:600;">
+                        <span style="color:#a3a3a3;">📦 GRID SIZE CAPACITY:</span>
+                        <span id="size-status-text">0 / 511 Pts</span>
+                    </div>
+                    <div class="ttrpg-bar-bg"><div id="size-bar-fill" class="ttrpg-bar-fill" style="background: #d4af37;"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="ttrpg-card">
+        <div class="ttrpg-card-header">✨ Active Buffs & Temporary Modifiers</div>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end;">
+            <div style="flex: 1; min-width: 140px;">
+                <label class="ttrpg-label">Target Stat</label>
+                <select id="buff-stat" class="ttrpg-select">
+                    <option value="strength">Strength Modifier</option>
+                    <option value="speed">Speed Modifier</option>
+                    <option value="endurance">Endurance Modifier</option>
+                    <option value="intelligence">Intelligence Modifier</option>
+                    <option value="magic">Magic Power Modifier</option>
+                    <option value="charisma">Charisma Modifier</option>
+                </select>
+            </div>
+            <div style="width: 70px;">
+                <label class="ttrpg-label">Value</label>
+                <input type="number" id="buff-value" value="1" class="ttrpg-input" style="text-align: center;">
+            </div>
+            <div style="flex: 2; min-width: 160px;">
+                <label class="ttrpg-label">Source Name / Spell</label>
+                <input type="text" id="buff-source" placeholder="e.g. Bless, Haste" class="ttrpg-input">
+            </div>
+            <div style="display: flex; gap: 8px;">
+                <button id="add-buff-btn" class="ttrpg-btn">Apply</button>
+                <button id="clear-buffs-btn" class="ttrpg-btn ttrpg-btn-danger">Rest</button>
+            </div>
+        </div>
+        <div id="active-buffs-list" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px;"></div>
+    </div>
+
+    <div class="ttrpg-card" style="background:transparent; border:none; padding:0; margin-bottom:24px;">
+        <div class="ttrpg-card-header">
+            <span>Attributes & Automated Progression Panel</span>
+            <div style="display: flex; align-items: center; gap: 6px;">
+                <label class="ttrpg-label" style="margin: 0;">Dice Profile:</label>
+                <select id="global-dice-type" class="ttrpg-select" style="padding: 4px 8px; width: auto; font-size:0.85em;">
+                    <option value="1d20">1d20 (Check)</option>
+                    <option value="1d12">1d12</option>
+                    <option value="1d10">1d10</option>
+                    <option value="1d8">1d8</option>
+                    <option value="1d6">1d6</option>
+                    <option value="1d4">1d4</option>
+                    <option value="2d6">2d6</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="ttrpg-grid-stats">
+            <script>
+                const trackedStats = [
+                    { id: 'strength', name: 'Strength' },
+                    { id: 'speed', name: 'Speed' },
+                    { id: 'endurance', name: 'Endurance' },
+                    { id: 'intelligence', name: 'Intelligence' },
+                    { id: 'magic', name: 'Magic Power' },
+                    { id: 'charisma', name: 'Charisma' }
+                ];
+                trackedStats.forEach(stat => {
+                    document.write(`
+                        <div onclick="toggleBreakdown('${stat.id}')" class="ttrpg-stat-card">
+                            <span onclick="event.stopPropagation(); rollTaleSpireCheck('${stat.id}')" style="position:absolute; top:6px; right:8px; cursor:pointer; font-size:1em;" title="Roll check">🎲</span>
+                            <label class="ttrpg-label" style="pointer-events:none; margin-bottom:2px;">${stat.name}</label>
+                            <input type="number" id="base-${stat.id}" value="10" onclick="event.stopPropagation();" class="ttrpg-input" style="width:55px; padding:3px; text-align:center; font-size:0.85em; font-weight:700; display:inline-block; margin-bottom:4px;">
+                            <div id="mod-${stat.id}" class="ttrpg-stat-bonus">Bonus: +0</div>
+                            <div onclick="event.stopPropagation();" style="margin-top: 4px; display: flex; align-items: center; justify-content: center; gap: 4px;">
+                                <span class="ttrpg-label" style="margin:0; font-size:0.7em;">Prof Tier:</span>
+                                <input type="number" id="prof-${stat.id}" value="0" min="0" class="ttrpg-input" style="width: 42px; padding:2px; text-align:center; font-size:0.8em; border-color:#3a3a42;">
+                            </div>
+                            <div id="breakdown-${stat.id}" style="display: none; background: #121214; border-top: 1px solid #2a2a32; text-align: left; padding: 8px; margin-top: 8px; font-size: 0.75em; border-radius: 4px; color:#a3a3a3;"></div>
+                        </div>
+                    `);
+                });
+            </script>
+        </div>
+    </div>
+
+    <div class="ttrpg-card">
+        <div class="ttrpg-card-header">
+            <span>Character Notebook</span>
+            <button id="add-new-tab-btn" class="ttrpg-btn" style="padding: 3px 8px; font-size: 0.75em;">➕ Add Note Tab</button>
+        </div>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px;" id="dynamic-tabs-container"></div>
+        <textarea id="notepad-textarea" class="ttrpg-input" style="height: 110px; font-family: inherit; resize: vertical; padding: 12px;"></textarea>
+    </div>
+
+    <div style="margin-bottom: 20px; text-align: center;">
+        <button id="open-modal-btn" class="ttrpg-btn" style="width:100%; max-width:400px; padding:12px;">📁 Open Vault Asset Index Search Engine</button>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+        <div class="ttrpg-card" style="margin-bottom:0;">
+            <div class="ttrpg-card-header" style="color:#4da6ff; border-color:#212b36;">⚔️ Weapons</div>
+            <ul id="weapon-list" class="ttrpg-list"></ul>
+        </div>
+        <div class="ttrpg-card" style="margin-bottom:0;">
+            <div class="ttrpg-card-header" style="color:#ffaa4d; border-color:#362b21;">✨ Spells</div>
+            <ul id="spell-list" class="ttrpg-list"></ul>
+        </div>
+        <div class="ttrpg-card" style="margin-bottom:0;">
+            <div class="ttrpg-card-header" style="color:#a8ff4d; border-color:#2b3621;">📜 Abilities</div>
+            <ul id="ability-list" class="ttrpg-list"></ul>
+        </div>
+        <div class="ttrpg-card" style="margin-bottom:0;">
+            <div class="ttrpg-card-header" style="color:#e066ff; border-color:#332136;">🎒 Inventory</div>
+            <ul id="item-list" class="ttrpg-list"></ul>
+        </div>
+    </div>
+</div>
+
+<div id="item-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; justify-content: center; align-items: center; font-family: system-ui, -apple-system, sans-serif;">
+    <div class="ttrpg-card" style="background: #1a1a1e; width: 90%; max-width: 480px; padding: 20px; border-color: #d4af37;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 1px solid #2a2a32; padding-bottom: 8px;">
+            <h3 style="margin: 0; color: #d4af37; font-size:1.1em; text-transform:uppercase; letter-spacing:0.03em;">Vault Asset Browser</h3>
+            <button id="close-modal-btn" style="background: none; border: none; color: #ff4d4d; font-size: 24px; cursor: pointer; line-height: 1;">&times;</button>
+        </div>
+        <div style="display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap;">
+            <button class="filter-tab ttrpg-tab active" data-tag="weapon">Weapons</button>
+            <button class="filter-tab ttrpg-tab" data-tag="spell">Spells</button>
+            <button class="filter-tab ttrpg-tab" data-tag="ability">Abilities</button>
+            <button class="filter-tab ttrpg-tab" data-tag="item">Items</button>
+            <button class="filter-tab ttrpg-tab" data-tag="class" style="border-color:#d4af37;">Classes</button>
+        </div>
+        <input type="text" id="modal-search" placeholder="🔍 Filter index records by query..." class="ttrpg-input" style="margin-bottom: 12px;">
+        <div id="modal-results-list" style="max-height: 220px; overflow-y: auto; background: #121214; border-radius: 6px; border: 1px solid #2a2a32; padding: 4px;"></div>
+    </div>
+</div>
+
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+    let wikiDatabase = [];
+    let activeFilterTag = 'weapon';
+    let currentActiveTabId = '';
+
+    let charData = { 
+        name: '', class: '', level: 1, profBonus: 2, hp: 10,
+        heightFeet: 5, heightInches: 11, weightLbs: 150,
+        baseStats: { strength: 10, speed: 10, endurance: 10, intelligence: 10, magic: 10, charisma: 10 },
+        proficiencies: { strength: 0, speed: 0, endurance: 0, intelligence: 0, magic: 0, charisma: 0 },
+        inventory: [], allyBuffs: [], classTags: [], classProfs: [],
+        customTabs: [{ id: 't1', label: '📜 Backstory', content: '' }, { id: 't2', label: '📖 Diary', content: '' }]
+    };
+
+    const statNames = ['strength', 'speed', 'endurance', 'intelligence', 'magic', 'charisma'];
+    let calculatedMods = { strength: 0, speed: 0, endurance: 0, intelligence: 0, magic: 0, charisma: 0 };
+
+    const modal = document.getElementById('item-modal');
+    const searchBar = document.getElementById('modal-search');
+    const resultsContainer = document.getElementById('modal-results-list');
+    const notepadTextarea = document.getElementById('notepad-textarea');
+    const tabsContainer = document.getElementById('dynamic-tabs-container');
+    const topClassDisplay = document.getElementById('char-class-display-top');
+    const buffsListContainer = document.getElementById('active-buffs-list');
+
+    async function loadWikiDatabase() {
+        try {
+            const response = await fetch('../search/search_index.json');
+            const data = await response.json();
+            wikiDatabase = data.docs;
+        } catch (e) { console.error("Could not load database file system.", e); }
+    }
+
+    function processAndApplyClassSelection(classPageObj) {
+        if(!classPageObj) return;
+        charData.class = classPageObj.title;
+        charData.classTags = (classPageObj.tags || []).filter(t => t !== 'class');
+        const pageText = (classPageObj.text || '').toLowerCase();
+
+        charData.classProfs = [];
+        statNames.forEach(stat => {
+            const profRegex = new RegExp(`(?:proficient in ${stat}|${stat} proficiency)(?:\\s+(\\d+))?`);
+            const match = pageText.match(profRegex);
+
+            if (match) {
+                const tierValue = match[1] ? parseInt(match[1]) : 1;
+                charData.classProfs.push(`${stat} (${tierValue})`);
+                charData.proficiencies[stat] = tierValue;
+                document.getElementById(`prof-${stat}`).value = tierValue;
+            }
+        });
+
+        topClassDisplay.value = charData.class;
+        document.getElementById('class-tags-display').innerText = charData.classTags.join(', ') || 'None';
+        document.getElementById('class-prof-display').innerText = charData.classProfs.map(s => s.toUpperCase()).join(', ') || 'None';
+        document.getElementById('class-info-tray').style.display = 'block';
+        saveCharacter(); 
+        calculateModifiers();
+    }
+
+    window.rollTaleSpireCheck = function(stat) {
+        const selectedDice = document.getElementById('global-dice-type').value;
+        const baseValue = parseInt(document.getElementById(`base-${stat}`).value) || 0;
+        const totalBonusValue = calculatedMods[stat] || 0; 
+        const combinedBonus = baseValue + totalBonusValue;
+        const sign = combinedBonus >= 0 ? '+' : '';
+        window.location.href = `talespire://dice/${stat.toUpperCase()}_CHECK:${selectedDice}${sign}${combinedBonus}`;
+    };
+
+    window.rollCustomMacro = function(label, formula) {
+        window.location.href = `talespire://dice/${label.replace(/[^a-zA-Z0-9_]/g, '_')}:${formula}`;
+    };
+
+    function calculateEncumbrance() {
+        const strBase = parseInt(document.getElementById('base-strength').value) || 0;
+        const strMod = calculatedMods['strength'] || 0;
+        const totalStr = strBase + strMod;
+        const weightInput = parseFloat(document.getElementById('physical-weight').value) || 0;
+        const maxWeight = weightInput * 0.5 * ((totalStr / 10) + 1);
+
+        const ft = document.getElementById('size-feet').value.toString();
+        const inch = parseInt(document.getElementById('size-inches').value) || 0;
+        const maxSizePoints = parseInt(ft + (inch < 10 ? '0' + inch : inch.toString())) || 0;
+
+        let currentWeight = 0, currentSizePoints = 0;
+        charData.inventory.forEach(item => {
+            if (item.active) {
+                currentWeight += parseFloat(item.weight) || 0;
+                currentSizePoints += parseInt(item.sizePoints) || 0;
+            }
+        });
+
+        document.getElementById('weight-status-text').innerText = `${currentWeight.toFixed(1)} / ${maxWeight.toFixed(1)} lbs`;
+        document.getElementById('weight-bar-fill').style.width = `${Math.min(100, (currentWeight / (maxWeight || 1)) * 100)}%`;
+        document.getElementById('size-status-text').innerText = `${currentSizePoints} / ${maxSizePoints} Pts`;
+        document.getElementById('size-bar-fill').style.width = `${Math.min(100, (currentSizePoints / (maxSizePoints || 1)) * 100)}%`;
+    }
+
+    function parseItemWeightAndSize(textBlock) {
+        let weight = 0, sizePoints = 0, text = textBlock.toLowerCase();
+        const weightMatch = text.match(/(?:weight|wgt):\s*([\d.]+)\s*lbs?/);
+        if (weightMatch) weight = parseFloat(weightMatch[1]);
+
+        if (text.includes('size: xs') || text.includes('extra small')) sizePoints = 5;
+        else if (text.includes('size: s') || text.includes('small')) sizePoints = 10;
+        else if (text.includes('size: m') || text.includes('medium')) sizePoints = 25;
+        else if (text.includes('size: l') || text.includes('large')) sizePoints = 50;
+        else if (text.includes('size: h') || text.includes('huge')) sizePoints = 100;
+        else if (text.includes('size: xl') || text.includes('extra large')) sizePoints = 200;
+        return { weight, sizePoints };
+    }
+
+    function calculateModifiers() {
+        let baseGearModifiers = { strength: 0, speed: 0, endurance: 0, intelligence: 0, magic: 0, charisma: 0 };
+        let breakdownData = { strength: [], speed: [], endurance: [], intelligence: [], magic: [], charisma: [] };
+
+        charData.inventory.forEach(item => {
+            if (item.active && item.modStat && item.modValue && baseGearModifiers[item.modStat] !== undefined) {
+                baseGearModifiers[item.modStat] += parseInt(item.modValue);
+                breakdownData[item.modStat].push(`💼 ${item.title} (${item.modValue > 0 ? '+' : ''}${item.modValue})`);
+            }
+        });
+
+        if (charData.allyBuffs && charData.allyBuffs.length > 0) {
+            charData.allyBuffs.forEach(buff => {
+                if (baseGearModifiers[buff.stat] !== undefined) {
+                    baseGearModifiers[buff.stat] += parseInt(buff.value);
+                    breakdownData[buff.stat].push(`✨ ${buff.source} (${buff.value > 0 ? '+' : ''}${buff.value})`);
+                }
+            });
+        }
+
+        statNames.forEach(stat => {
+            let totalBonus = baseGearModifiers[stat];
+            const activeTier = parseInt(charData.proficiencies[stat]) || 0;
+            if (activeTier > 0) {
+                const characterLevel = Math.max(1, parseInt(charData.level) || 1);
+                const computedProfBonus = characterLevel * (parseInt(charData.profBonus) || 2) * activeTier;
+                totalBonus += computedProfBonus;
+                breakdownData[stat].push(`🎯 Tier ${activeTier} Mastery (Lvl ${characterLevel}): +${computedProfBonus}`);
+            }
+
+            calculatedMods[stat] = totalBonus;
+            document.getElementById(`mod-${stat}`).innerText = `Bonus: ${totalBonus >= 0 ? '+' : ''}${totalBonus}`;
+            const panel = document.getElementById(`breakdown-${stat}`);
+            if (breakdownData[stat].length === 0) {
+                panel.innerHTML = `<span style="color:#555; font-style:italic;">No active modifiers</span>`;
+            } else {
+                panel.innerHTML = breakdownData[stat].map(line => `<div style="margin-bottom:2px; border-bottom:1px dashed #222; padding-bottom:2px;">${line}</div>`).join('') + 
+                                  `<div style="font-weight:bold; color:#fff; margin-top:4px; text-align:right;">Total: ${totalBonus >= 0 ? '+' : ''}${totalBonus}</div>`;
+            }
+        });
+        calculateEncumbrance();
+    }
+
+    function renderActiveBuffsList() {
+        buffsListContainer.innerHTML = '';
+        if (!charData.allyBuffs) charData.allyBuffs = [];
+
+        charData.allyBuffs.forEach((buff, index) => {
+            const badge = document.createElement('div');
+            badge.className = 'ttrpg-buff-badge';
+            badge.innerHTML = `
+                <span><b>${buff.source}</b> [${buff.stat.toUpperCase()}]: ${buff.value > 0 ? '+' : ''}${buff.value}</span>
+                <span style="color:#ff4d4d; cursor:pointer; font-weight:bold;" data-buff-idx="${index}">&times;</span>
+            `;
+            badge.querySelector('[data-buff-idx]').addEventListener('click', (e) => {
+                const idx = parseInt(e.target.getAttribute('data-buff-idx'));
+                charData.allyBuffs.splice(idx, 1);
+                saveCharacter();
+                renderActiveBuffsList();
+                calculateModifiers();
+            });
+            buffsListContainer.appendChild(badge);
+        });
+    }
+
+    document.getElementById('add-buff-btn').addEventListener('click', () => {
+        const stat = document.getElementById('buff-stat').value;
+        const value = parseInt(document.getElementById('buff-value').value) || 0;
+        let source = document.getElementById('buff-source').value.trim();
+
+        if (!source) source = "Temporary Modifier";
+        if (value === 0) return;
+
+        if (!charData.allyBuffs) charData.allyBuffs = [];
+        charData.allyBuffs.push({ stat, value, source });
+
+        document.getElementById('buff-source').value = '';
+        saveCharacter();
+        renderActiveBuffsList();
+        calculateModifiers();
+    });
+
+    document.getElementById('clear-buffs-btn').addEventListener('click', () => {
+        charData.allyBuffs = [];
+        saveCharacter();
+        renderActiveBuffsList();
+        calculateModifiers();
+    });
+
+    function renderModalItems() {
+        resultsContainer.innerHTML = '';
+        const searchWord = searchBar.value.toLowerCase();
+        const filtered = wikiDatabase.filter(item => item.tags && item.tags.includes(activeFilterTag) && item.title.toLowerCase().includes(searchWord));
+
+        filtered.forEach(item => {
+            const row = document.createElement('div');
+            row.style.cssText = "padding: 8px; border-bottom: 1px solid #2a2a32; display: flex; justify-content: space-between; align-items: center; font-size:0.9em;";
+            row.innerHTML = `<div><b>${item.title}</b></div><button class="ttrpg-btn" style="font-size:0.75em; padding: 4px 8px;">${activeFilterTag === 'class' ? 'Equip' : 'Add'}</button>`;
+            row.querySelector('button').addEventListener('click', () => {
+                if (activeFilterTag === 'class') {
+                    processAndApplyClassSelection(item);
+                } else {
+                    let modStat = null, modValue = 0, formula = "1d20", textDump = (item.text || '').toLowerCase();
+                    statNames.forEach(stat => {
+                        const found = textDump.match(new RegExp(`${stat}\\s+mod\\s+([+-]?\\d+)`));
+                        if (found) { modStat = stat; modValue = parseInt(found[1]); }
+                    });
+                    const diceMatch = textDump.match(/(\d+d\d+([+-]\d+)?)/);
+                    if (diceMatch) formula = diceMatch[1];
+                    const measurements = parseItemWeightAndSize(item.text || '');
+
+                    charData.inventory.push({ 
+                        title: item.title, path: `../${item.location}`, type: activeFilterTag, active: false, 
+                        modStat, modValue, formula, weight: measurements.weight, sizePoints: measurements.sizePoints 
+                    });
+                    saveCharacter(); renderCharacterLists();
+                }
+                modal.style.display = 'none';
+            });
+            resultsContainer.appendChild(row);
+        });
+    }
+
+    function renderCharacterLists() {
+        ['weapon', 'spell', 'ability', 'item'].forEach(type => document.getElementById(`${type}-list`).innerHTML = '');
+        charData.inventory.forEach((item, index) => {
+            const targetUl = document.getElementById(`${item.type}-list`);
+            if(!targetUl) return;
+            const li = document.createElement('li');
+            li.className = `ttrpg-list-item ${item.active ? 'active' : ''}`;
+
+            // Clean dynamic row item matching alignment explicitly to strip off offsets
+            li.innerHTML = `
+                <div style="width: 100%; display: block; margin: 0 0 2px 0; padding: 0;">
+                    <a href="${item.path}" target="_blank" style="font-weight:600; color:#fff; text-decoration:none; font-size: 0.95em; word-break: normal; overflow-wrap: break-word; display: block; margin: 0; padding: 0;">${item.title}</a>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; height: 28px; min-height: 28px; margin: 0; padding: 0; box-sizing: border-box;">
+                    <label style="display: flex; align-items: center; gap: 6px; height: 100%; margin: 0; padding: 0; cursor: pointer; user-select: none;">
+                        <input type="checkbox" ${item.active ? 'checked' : ''} id="inv-check-${index}" style="cursor:pointer; width: 14px; height: 14px; margin: 0; padding: 0; display: inline-block;">
+                        <span style="font-size: 0.72em; color: #a3a3a3; text-transform: uppercase; font-weight: 700; letter-spacing: 0.03em; display: inline-block; line-height: 1;">Equipped</span>
+                    </label>
+                    <div style="display: flex; align-items: center; gap: 8px; height: 100%; margin: 0; padding: 0;">
+                        <button id="inv-roll-${index}" style="background:#121214; border:1px solid #2a2a32; color:#d4af37; font-size:0.72em; border-radius:4px; padding: 0 8px; height: 24px; box-sizing: border-box; cursor:pointer; display: inline-flex; align-items: center; justify-content: center; gap: 4px; font-weight: 700; margin: 0; line-height: 1; text-transform: uppercase;">🎲 Roll</button>
+                        <span id="inv-del-${index}" style="color:#ff4d4d; cursor:pointer; font-weight: 700; font-size: 1.3em; display: inline-flex; align-items: center; justify-content: center; height: 24px; width: 20px; text-align: center; margin: 0; padding: 0; line-height: 1;">&times;</span>
+                    </div>
+                </div>
+            `;
+            targetUl.appendChild(li);
+
+            document.getElementById(`inv-check-${index}`).addEventListener('change', () => {
+                charData.inventory[index].active = !charData.inventory[index].active;
+                saveCharacter();
+                renderCharacterLists();
+            });
+            document.getElementById(`inv-roll-${index}`).addEventListener('click', () => {
+                rollCustomMacro(item.title, item.formula || '1d20');
+            });
+            document.getElementById(`inv-del-${index}`).addEventListener('click', () => {
+                charData.inventory.splice(index, 1);
+                saveCharacter();
+                renderCharacterLists();
+            });
+        });
+        calculateModifiers();
+    }
+
+    function renderNotepadTabs() {
+        tabsContainer.innerHTML = '';
+        charData.customTabs.forEach((tab, index) => {
+            const isActive = tab.id === currentActiveTabId;
+            const btn = document.createElement('button');
+            btn.className = `ttrpg-tab ${isActive ? 'active' : ''}`;
+
+            btn.innerHTML = `
+                <span>${tab.label}</span>
+                <span class="close-tab-trigger" data-index="${index}" style="color: #ff4d4d; margin-left: 4px; font-weight: bold; font-size: 1.1em; cursor: pointer; display: inline-block;">&times;</span>
+            `;
+
+            btn.addEventListener('click', (e) => {
+                if (e.target.classList.contains('close-tab-trigger')) {
+                    e.stopPropagation();
+                    const targetIndex = parseInt(e.target.getAttribute('data-index'));
+                    removeNotepadTab(targetIndex);
+                } else {
+                    currentActiveTabId = tab.id; 
+                    renderNotepadTabs(); 
+                }
+            });
+            tabsContainer.appendChild(btn);
+            if (isActive) notepadTextarea.value = tab.content || '';
+        });
+    }
+
+    function removeNotepadTab(index) {
+        if (charData.customTabs.length <= 1) {
+            alert("Your character notebook must contain at least one primary note block layer.");
+            return;
+        }
+        const removedId = charData.customTabs[index].id;
+        charData.customTabs.splice(index, 1);
+
+        if (currentActiveTabId === removedId) {
+            currentActiveTabId = charData.customTabs[0].id;
+        }
+        saveCharacter();
+        renderNotepadTabs();
+    }
+
+    notepadTextarea.addEventListener('input', () => {
+        const targetTab = charData.customTabs.find(t => t.id === currentActiveTabId);
+        if (targetTab) { 
+            targetTab.content = notepadTextarea.value; 
+            saveCharacter(); 
+        }
+    });
+
+    document.getElementById('add-new-tab-btn').addEventListener('click', () => {
+        const title = prompt("Enter Note Tab Title:");
+        if (title && title.trim() !== "") {
+            const newId = 'tab_' + Date.now();
+            charData.customTabs.push({ id: newId, label: title.trim(), content: '' });
+            currentActiveTabId = newId;
+            saveCharacter();
+            renderNotepadTabs();
+        }
+    });
+
+    window.toggleBreakdown = function(stat) { const pane = document.getElementById(`breakdown-${stat}`); pane.style.display = (pane.style.display === 'none') ? 'block' : 'none'; };
+
+    function saveCharacter() {
+        statNames.forEach(s => {
+            charData.baseStats[s] = parseInt(document.getElementById(`base-${s}`).value) || 10;
+            charData.proficiencies[s] = Math.max(0, parseInt(document.getElementById(`prof-${s}`).value) || 0);
+        });
+        charData.name = document.getElementById('char-name').value;
+        charData.level = document.getElementById('char-level').value;
+        charData.profBonus = document.getElementById('char-prof-bonus').value;
+        charData.hp = document.getElementById('char-hp').value;
+        charData.heightFeet = document.getElementById('size-feet').value;
+        charData.heightInches = document.getElementById('size-inches').value;
+        charData.weightLbs = document.getElementById('physical-weight').value;
+        localStorage.setItem('ttrpg_uniform_sheet_v3', JSON.stringify(charData));
+    }
+
+    function loadCharacter() {
+        const saved = localStorage.getItem('ttrpg_uniform_sheet_v3') || localStorage.getItem('ttrpg_uniform_sheet_v2');
+        if(saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed.customTabs && parsed.customTabs.length > 0) charData.customTabs = parsed.customTabs;
+            charData.name = parsed.name || '';
+            charData.class = parsed.class || '';
+            charData.level = parsed.level || 1;
+            charData.profBonus = parsed.profBonus || 2;
+            charData.hp = parsed.hp || 10;
+            charData.heightFeet = parsed.heightFeet || 5;
+            charData.heightInches = parsed.heightInches || 11;
+            charData.weightLbs = parsed.weightLbs || 150;
+            charData.baseStats = parsed.baseStats || charData.baseStats;
+            charData.proficiencies = parsed.proficiencies || charData.proficiencies;
+            charData.inventory = parsed.inventory || [];
+            charData.classTags = parsed.classTags || [];
+            charData.classProfs = parsed.classProfs || [];
+            charData.allyBuffs = parsed.allyBuffs || [];
+
+            document.getElementById('char-name').value = charData.name;
+            topClassDisplay.value = charData.class;
+            document.getElementById('char-level').value = charData.level;
+            document.getElementById('char-prof-bonus').value = charData.profBonus;
+            document.getElementById('char-hp').value = charData.hp;
+            document.getElementById('size-feet').value = charData.heightFeet;
+            document.getElementById('size-inches').value = charData.heightInches;
+            document.getElementById('physical-weight').value = charData.weightLbs;
+
+            statNames.forEach(s => {
+                if(charData.baseStats[s] !== undefined) document.getElementById(`base-${s}`).value = charData.baseStats[s];
+                if(charData.proficiencies[s] !== undefined) document.getElementById(`prof-${s}`).value = charData.proficiencies[s];
+            });
+            if(charData.class) {
+                document.getElementById('class-tags-display').innerText = charData.classTags.join(', ') || 'None';
+                document.getElementById('class-prof-display').innerText = charData.classProfs.map(s => s.toUpperCase()).join(', ') || 'None';
+                document.getElementById('class-info-tray').style.display = 'block';
+            }
+        }
+        currentActiveTabId = charData.customTabs[0].id;
+        renderNotepadTabs(); renderCharacterLists(); renderActiveBuffsList();
+    }
+
+    document.getElementById('open-modal-btn').addEventListener('click', () => modal.style.display = 'flex');
+    document.getElementById('close-modal-btn').addEventListener('click', () => modal.style.display = 'none');
+    searchBar.addEventListener('input', renderModalItems);
+
+    document.querySelectorAll('.filter-tab').forEach(t => t.addEventListener('click', (e) => { 
+        document.querySelectorAll('.filter-tab').forEach(btn => btn.classList.remove('active'));
+        e.target.classList.add('active');
+        activeFilterTag = e.target.getAttribute('data-tag'); 
+        searchBar.value = ''; 
+        renderModalItems(); 
+    }));
+
+    ['char-name', 'char-level', 'char-prof-bonus', 'char-hp', 'size-feet', 'size-inches', 'physical-weight'].forEach(id => document.getElementById(id).addEventListener('input', saveCharacter));
+    ['char-level', 'char-prof-bonus'].forEach(id => document.getElementById(id).addEventListener('input', calculateModifiers));
+    statNames.forEach(s => {
+        document.getElementById(`base-${s}`).addEventListener('input', () => { saveCharacter(); calculateModifiers(); });
+        document.getElementById(`prof-${s}`).addEventListener('input', () => { saveCharacter(); calculateModifiers(); });
+    });
+    ['physical-weight', 'size-feet', 'size-inches'].forEach(id => document.getElementById(id).addEventListener('input', calculateEncumbrance));
+
+    loadWikiDatabase().then(() => loadCharacter());
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["search.suggest", "navigation.tabs", "toc.integrate"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../javascripts/inventory.js"></script>
+      
+        <script src="../javascripts/dice-roller.js"></script>
+      
+        <script src="../javascripts/main-loader.js"></script>
+      
+    
+  </body>
+</html>

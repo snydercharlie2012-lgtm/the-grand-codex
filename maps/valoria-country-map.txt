@@ -1,0 +1,4 @@
+PARENT: world-map.jpg
+
+PIN: 600, 450, The Obsidian Citadel, The imperial capital city, capital-city-map.jpg
+PIN: 300, 800, Camp Dawn, A military outpost on the border, camp-dawn.md
